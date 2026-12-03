@@ -1,5 +1,11 @@
 [
   {
+    "slug": "2026-12-03",
+    "title": "Post-AI Cryptography",
+    "standfirst": "An unprecedented joint statement from eight of the largest tech companies says to move your encryption now \u2014 and the reason, barely stated, is that AI found something. Meanwhile the adoption conversation finally graduates from \"what can I do with this\" to \"what does my whole team do with this.\"",
+    "date": "2026-12-03"
+  },
+  {
     "slug": "2026-11-29",
     "title": "The Shepherd Problem",
     "standfirst": "Agents stopped arriving one at a time \u2014 now they come in flocks, and the scarce resource is your attention. Meanwhile the models quietly stopped drawing pictures and started writing code that draws pictures.",
