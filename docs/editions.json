@@ -1,5 +1,11 @@
 [
   {
+    "slug": "2026-12-10",
+    "title": "The Mood Turns While the Agents Multiply",
+    "standfirst": "Capability keeps marching \u2014 into cyber ranges, into fleets of coordinated bots, onto your laptop \u2014 but this is the period the pushback stopped being a fringe and started topping the front page.",
+    "date": "2026-12-10"
+  },
+  {
     "slug": "2026-12-06",
     "title": "The Attack That Was Already in the Drawer",
     "standfirst": "The cryptography scare from Wednesday turns out to have a stranger shape: the models didn't find something new, they rediscovered something the NSA has apparently sat on since 2015 \u2014 and now the NSA wants to decide who gets to do this kind of math. Meanwhile, capability quietly migrates to the edge.",
