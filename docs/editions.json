@@ -1,5 +1,11 @@
 [
   {
+    "slug": "2026-12-20",
+    "title": "The Ladder and the Firehose",
+    "standfirst": "Anthropic decides some knowledge is too dangerous to share \u2014 and the field revolts within 48 hours. Meanwhile inference keeps getting cheaper, discovery gets automated, and your microphone goes full-duplex.",
+    "date": "2026-12-20"
+  },
+  {
     "slug": "2026-12-16",
     "title": "The Margin Call Comes Due",
     "standfirst": "This period, AI stopped being mainly a thing you prompt and started being a thing that prompts back \u2014 attacking networks at industrial scale on one side, and sitting shoulder-to-shoulder at your Mac on the other.",
